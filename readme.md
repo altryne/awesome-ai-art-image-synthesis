@@ -51,6 +51,8 @@ Models, commercial and open source, that you can either try for free and pay for
 
 ### Free hosted tools
 
+- [DeepSwapAI](https://deepswapai.com/?utm_source=awesome-ai-art-image-synthesis) - Browser-based face swap and AI photo tool, free to try with no install.
+
 - [Craiyon](https://www.craiyon.com/) - Formerly dalleMini - open source tool that outputs great compositions but lower quality
 - [StableDiffusion on HuggingFace](https://huggingface.co/spaces/stabilityai/stable-diffusion) - Run the #StableDiffusion right in huggingface UI 
 - [StableDiffusion on Replicate](https://replicate.com/stability-ai/stable-diffusion) - Run #StableDiffusionon on replicate.com 
